@@ -1,0 +1,6 @@
+{"rewrites": {
+  "2": "深度学习在图像识别中的应用已经相当普遍。数据规模上去之后，卷积神经网络在特征提取上的优势变得明显；网络越深，抽出的特征越抽象[1]。接下来的现实问题是：精度要保住，计算开销还得降。",
+  "3": "现有图像识别方法有哪些进展，本文先做了梳理；卷积神经网络的基本结构与训练流程也在分析之列。为检验所提方法是否有效，我们进一步开展了实验。相关结论可为后续研究提供参考。",
+  "4": "在方法梳理部分，本文回顾了现有图像识别方法，并分析了卷积神经网络的基本结构与训练流程。实验采用公开数据集，训练集、验证集与测试集按 7:2:1 划分（张三，2020）。所提方法在测试集上的准确率为 93.5%，比基线模型高 2.1 个百分点。",
+  "7": "We survey existing image recognition methods, then examine how convolutional neural networks are structured. Experiments show the proposed method works. Data augmentation matters a lot here: it shapes how well the model generalizes, and the resulting pipeline can serve as a starting point for later work."
+}}

@@ -1,0 +1,145 @@
+{
+  "task_version": 1,
+  "instruction": "对 tasks 中每一段按 rewrite_rules 改写，输出 JSON：{\"rewrites\": {\"<block_id>\": \"<改写后文本>\"}}。未改的段落不要出现在 rewrites 里。",
+  "task_count": 4,
+  "tasks": [
+    {
+      "block_id": 2,
+      "reasons": [
+        "AI痕迹:medium(17.0)",
+        "过渡词/套话",
+        "空泛大词",
+        "句长过于均一"
+      ],
+      "lang": "zh",
+      "original": "近年来，深度学习技术在图像识别领域得到了广泛应用。随着数据规模的不断扩大，卷积神经网络在特征提取方面展现出显著优势。研究表明，更深层的网络结构能够提取更抽象的特征[1]。因此，如何在保证精度的同时降低计算成本，成为该领域的重要问题。",
+      "char_count": 105,
+      "protected": {
+        "numbers": [
+          "1"
+        ],
+        "citations": [
+          "[1]"
+        ],
+        "quoted": [],
+        "latin": [],
+        "glossary": []
+      },
+      "suggestions": [
+        "打散句长：长短句交替，避免连续同长度句子。",
+        "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+        "把空泛大词换成原文已有的具体事实、数据或对象。"
+      ],
+      "rewrite_rules": [
+        "只改这一段，不增删事实、不编造数据或文献。",
+        "数字、引用标记、引号内文字、书名号、英文术语/缩写必须原样保留。",
+        "句长要长短交替；删掉模板化过渡词和空泛大词，用原文已有内容衔接。",
+        "保持学术书面语，不要改成口语，不要用第一人称“我觉得”。",
+        "长度控制在原文的 80%–120%。"
+      ]
+    },
+    {
+      "block_id": 3,
+      "reasons": [
+        "AI痕迹:high(31.5)",
+        "过渡词/套话",
+        "空泛大词",
+        "总结复述",
+        "句长过于均一"
+      ],
+      "lang": "zh",
+      "original": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。最后，通过实验验证了所提方法的有效性。综上所述，本文研究具有重要意义，能够为相关研究提供有力支撑。",
+      "char_count": 86,
+      "protected": {
+        "numbers": [],
+        "citations": [],
+        "quoted": [],
+        "latin": [],
+        "glossary": []
+      },
+      "suggestions": [
+        "打散句长：长短句交替，避免连续同长度句子。",
+        "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+        "把空泛大词换成原文已有的具体事实、数据或对象。",
+        "改掉工整的三段式/总分模板，允许段落结构不对称。",
+        "删掉结尾复述段，最后一句直接落在事实上。"
+      ],
+      "rewrite_rules": [
+        "只改这一段，不增删事实、不编造数据或文献。",
+        "数字、引用标记、引号内文字、书名号、英文术语/缩写必须原样保留。",
+        "句长要长短交替；删掉模板化过渡词和空泛大词，用原文已有内容衔接。",
+        "保持学术书面语，不要改成口语，不要用第一人称“我觉得”。",
+        "长度控制在原文的 80%–120%。"
+      ]
+    },
+    {
+      "block_id": 4,
+      "reasons": [
+        "连续42字重复×2"
+      ],
+      "lang": "zh",
+      "original": "需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。在实验部分，我们采用了公开数据集，并按照 7:2:1 的比例划分训练集、验证集与测试集（张三，2020）。实验结果表明，所提方法在测试集上取得了 93.5% 的准确率，较基线模型提升了 2.1 个百分点。",
+      "char_count": 129,
+      "protected": {
+        "numbers": [
+          "1",
+          "2",
+          "2.1",
+          "2020",
+          "7",
+          "93.5%"
+        ],
+        "citations": [
+          "（张三，2020）"
+        ],
+        "quoted": [],
+        "latin": [],
+        "glossary": []
+      },
+      "suggestions": [
+        "改写被标记的重复表达，保留原意、术语与引用，不要用机械同义词替换。"
+      ],
+      "rewrite_rules": [
+        "只改这一段，不增删事实、不编造数据或文献。",
+        "数字、引用标记、引号内文字、书名号、英文术语/缩写必须原样保留。",
+        "改变句式和语序，重新组织表达，不要只做同义词替换。",
+        "保持学术书面语，长度控制在原文的 80%–120%。"
+      ]
+    },
+    {
+      "block_id": 7,
+      "reasons": [
+        "AI痕迹:medium(15.0)",
+        "transition/cliche",
+        "ai_buzzword",
+        "mechanical_phrase"
+      ],
+      "lang": "en",
+      "original": "First, we review existing image recognition methods. Second, we analyze the structure of convolutional neural networks. Finally, experiments demonstrate the effectiveness of the proposed method. It is worth noting that the results underscore the pivotal role of data augmentation, and this study provides a robust and seamless framework for future research.",
+      "char_count": 299,
+      "protected": {
+        "numbers": [],
+        "citations": [],
+        "quoted": [],
+        "latin": [
+          "Finally",
+          "First",
+          "It",
+          "Second"
+        ],
+        "glossary": []
+      },
+      "suggestions": [
+        "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+        "把空泛大词换成原文已有的具体事实、数据或对象。"
+      ],
+      "rewrite_rules": [
+        "只改这一段，不增删事实、不编造数据或文献。",
+        "数字、引用标记、引号内文字、书名号、英文术语/缩写必须原样保留。",
+        "句长要长短交替；删掉模板化过渡词和空泛大词，用原文已有内容衔接。",
+        "保持学术书面语，不要改成口语，不要用第一人称“我觉得”。",
+        "长度控制在原文的 80%–120%。"
+      ]
+    }
+  ]
+}

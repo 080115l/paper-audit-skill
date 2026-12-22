@@ -1,0 +1,626 @@
+{
+  "extract": {
+    "file": "tests\\sample\\sample.docx",
+    "name": "sample.docx",
+    "format": "docx",
+    "warnings": [],
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "基于深度学习的图像识别方法研究",
+        "style": "Heading1",
+        "level": 1,
+        "id": 0
+      },
+      {
+        "type": "heading",
+        "text": "1 引言",
+        "style": "Heading2",
+        "level": 2,
+        "id": 1
+      },
+      {
+        "type": "paragraph",
+        "text": "近年来，深度学习技术在图像识别领域得到了广泛应用。随着数据规模的不断扩大，卷积神经网络在特征提取方面展现出显著优势。研究表明，更深层的网络结构能够提取更抽象的特征[1]。因此，如何在保证精度的同时降低计算成本，成为该领域的重要问题。",
+        "style": "",
+        "level": 0,
+        "id": 2
+      },
+      {
+        "type": "paragraph",
+        "text": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。最后，通过实验验证了所提方法的有效性。综上所述，本文研究具有重要意义，能够为相关研究提供有力支撑。",
+        "style": "",
+        "level": 0,
+        "id": 3
+      },
+      {
+        "type": "paragraph",
+        "text": "需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。在实验部分，我们采用了公开数据集，并按照 7:2:1 的比例划分训练集、验证集与测试集（张三，2020）。实验结果表明，所提方法在测试集上取得了 93.5% 的准确率，较基线模型提升了 2.1 个百分点。",
+        "style": "",
+        "level": 0,
+        "id": 4
+      },
+      {
+        "type": "table",
+        "text": "模型 | 准确率\nResNet-50 | 93.5%",
+        "id": 5
+      },
+      {
+        "type": "heading",
+        "text": "2 Related Work",
+        "style": "Heading2",
+        "level": 2,
+        "id": 6
+      },
+      {
+        "type": "paragraph",
+        "text": "First, we review existing image recognition methods. Second, we analyze the structure of convolutional neural networks. Finally, experiments demonstrate the effectiveness of the proposed method. It is worth noting that the results underscore the pivotal role of data augmentation, and this study provides a robust and seamless framework for future research.",
+        "style": "",
+        "level": 0,
+        "id": 7
+      },
+      {
+        "type": "paragraph",
+        "text": "综上所述，本文围绕图像识别任务展开研究，验证了数据增强与网络深度对识别性能的影响。值得注意的是，本文方法在低分辨率图像上仍存在一定局限，后续可结合注意力机制进一步改进。",
+        "style": "",
+        "level": 0,
+        "id": 8
+      },
+      {
+        "type": "heading",
+        "text": "参考文献",
+        "style": "Heading1",
+        "level": 1,
+        "id": 9
+      },
+      {
+        "type": "paragraph",
+        "text": "[1] 张三, 李四. 卷积神经网络研究综述[J]. 计算机学报, 2020, 43(5): 1-15.",
+        "style": "",
+        "level": 0,
+        "id": 10
+      },
+      {
+        "type": "paragraph",
+        "text": "[2] Smith J, Doe A. Deep learning for image recognition[J]. Pattern Recognition, 2021, 110: 107-120.",
+        "style": "",
+        "level": 0,
+        "id": 11
+      }
+    ],
+    "meta": {
+      "block_count": 12,
+      "char_count": 937
+    }
+  },
+  "cite": {
+    "sections": {
+      "0": "body",
+      "1": "body",
+      "2": "body",
+      "3": "body",
+      "4": "body",
+      "5": "body",
+      "6": "body",
+      "7": "body",
+      "8": "body",
+      "9": "references",
+      "10": "references",
+      "11": "references"
+    },
+    "body_block_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "excluded_block_ids": [
+      9,
+      10,
+      11
+    ],
+    "citations": [
+      {
+        "block_id": 2,
+        "start": 81,
+        "end": 84,
+        "text": "[1]"
+      },
+      {
+        "block_id": 4,
+        "start": 96,
+        "end": 105,
+        "text": "（张三，2020）"
+      }
+    ],
+    "citation_count": 2,
+    "reference_block_ids": [
+      9,
+      10,
+      11
+    ],
+    "reference_entry_count": 2
+  },
+  "local": {
+    "metrics": {
+      "scope": "local_self_check",
+      "lang": "zh",
+      "min_match_chars": 13,
+      "body_chars": 697,
+      "body_chars_after_citation_removal": 690,
+      "raw_copy_ratio_pct": 12.05,
+      "citation_adjusted_ratio_pct": 12.17,
+      "near_dup_ratio_pct": 6.03,
+      "estimated_copy_ratio_pct": 12.05,
+      "exact_repeat_count": 2,
+      "near_dup_pair_count": 2,
+      "repeated_chars": 84,
+      "near_dup_chars": 42,
+      "near_dup_only_chars": 0
+    },
+    "repeats": [
+      {
+        "block_id": 3,
+        "start": 0,
+        "end": 45,
+        "text": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程",
+        "char_len": 42,
+        "occurrences": 2
+      },
+      {
+        "block_id": 4,
+        "start": 7,
+        "end": 52,
+        "text": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程",
+        "char_len": 42,
+        "occurrences": 2
+      }
+    ],
+    "near_duplicates": [
+      {
+        "block_id": 3,
+        "start": 0,
+        "end": 23,
+        "text": "首先，本文对现有的图像识别方法进行了系统梳理。",
+        "matched_block_id": 4,
+        "matched_text": "需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。",
+        "jaccard": 0.76,
+        "lexical_cosine": 0.8771
+      },
+      {
+        "block_id": 3,
+        "start": 23,
+        "end": 46,
+        "text": "其次，分析了卷积神经网络的基本结构与训练流程。",
+        "matched_block_id": 4,
+        "matched_text": "其次，分析了卷积神经网络的基本结构与训练流程。",
+        "jaccard": 1.0,
+        "lexical_cosine": 1.0
+      }
+    ],
+    "highlights": {
+      "3": [
+        {
+          "start": 0,
+          "end": 45,
+          "kind": "exact"
+        },
+        {
+          "start": 0,
+          "end": 23,
+          "kind": "near"
+        },
+        {
+          "start": 23,
+          "end": 46,
+          "kind": "near"
+        }
+      ],
+      "4": [
+        {
+          "start": 7,
+          "end": 52,
+          "kind": "exact"
+        }
+      ]
+    },
+    "normalized_texts": {
+      "2": "近年来，深度学习技术在图像识别领域得到了广泛应用。随着数据规模的不断扩大，卷积神经网络在特征提取方面展现出显著优势。研究表明，更深层的网络结构能够提取更抽象的特征▢▢▢。因此，如何在保证精度的同时降低计算成本，成为该领域的重要问题。",
+      "3": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。最后，通过实验验证了所提方法的有效性。综上所述，本文研究具有重要意义，能够为相关研究提供有力支撑。",
+      "4": "需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。在实验部分，我们采用了公开数据集，并按照 7:2:1 的比例划分训练集、验证集与测试集▢▢▢▢▢▢▢▢▢。实验结果表明，所提方法在测试集上取得了 93.5% 的准确率，较基线模型提升了 2.1 个百分点。",
+      "7": "First, we review existing image recognition methods. Second, we analyze the structure of convolutional neural networks. Finally, experiments demonstrate the effectiveness of the proposed method. It is worth noting that the results underscore the pivotal role of data augmentation, and this study provides a robust and seamless framework for future research.",
+      "8": "综上所述，本文围绕图像识别任务展开研究，验证了数据增强与网络深度对识别性能的影响。值得注意的是，本文方法在低分辨率图像上仍存在一定局限，后续可结合注意力机制进一步改进。"
+    },
+    "notes": [
+      "本地查重只检测本文件内部的重复与洗稿，不含知网/维普/万方私有比对库。",
+      "跨文献比对结果见公开源比对（OpenAlex/Crossref/arXiv/Europe PMC），覆盖率有限。"
+    ]
+  },
+  "ai_trace": {
+    "scope": "heuristic_rule_based",
+    "disclaimer": "启发式规则痕迹检查，不是知网 AIGC/维普/Turnitin 检测分数，不构成通过检测的保证。",
+    "overall_index": 25.5,
+    "overall_level": "medium",
+    "paragraphs_checked": 5,
+    "flagged_count": 3,
+    "high_count": 1,
+    "medium_count": 2,
+    "paragraphs": [
+      {
+        "trace_index": 31.5,
+        "level": "high",
+        "lang": "zh",
+        "hits": [
+          {
+            "feature": "过渡词/套话",
+            "terms": [
+              {
+                "term": "首先",
+                "count": 1
+              },
+              {
+                "term": "其次",
+                "count": 1
+              },
+              {
+                "term": "最后",
+                "count": 1
+              },
+              {
+                "term": "综上所述",
+                "count": 1
+              }
+            ],
+            "count": 4,
+            "weight": 6.0
+          },
+          {
+            "feature": "空泛大词",
+            "terms": [
+              {
+                "term": "具有重要意义",
+                "count": 1
+              },
+              {
+                "term": "有力支撑",
+                "count": 1
+              }
+            ],
+            "count": 2,
+            "weight": 6.0
+          },
+          {
+            "feature": "总结复述",
+            "terms": [
+              {
+                "term": "综上所述",
+                "count": 1
+              },
+              {
+                "term": "综上",
+                "count": 1
+              }
+            ],
+            "count": 2,
+            "weight": 4.5
+          },
+          {
+            "feature": "句长过于均一",
+            "detail": "句数 4，平均句长 21.5，标准差 3.6",
+            "weight": 8.0
+          },
+          {
+            "feature": "排比/三段式结构",
+            "detail": "检测到 首先-其次-最后 / 一是-二是-三是 式列举",
+            "weight": 7.0
+          }
+        ],
+        "metrics": {
+          "sentence_count": 4,
+          "avg_sentence_len": 21.5,
+          "sentence_len_std": 3.6,
+          "wc": 86
+        },
+        "suggestions": [
+          "打散句长：长短句交替，避免连续同长度句子。",
+          "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+          "把空泛大词换成原文已有的具体事实、数据或对象。",
+          "改掉工整的三段式/总分模板，允许段落结构不对称。",
+          "删掉结尾复述段，最后一句直接落在事实上。"
+        ],
+        "block_id": 3,
+        "preview": "首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。最后，通过实验验证了所提方法"
+      },
+      {
+        "trace_index": 17.0,
+        "level": "medium",
+        "lang": "zh",
+        "hits": [
+          {
+            "feature": "过渡词/套话",
+            "terms": [
+              {
+                "term": "因此",
+                "count": 1
+              }
+            ],
+            "count": 1,
+            "weight": 3.0
+          },
+          {
+            "feature": "空泛大词",
+            "terms": [
+              {
+                "term": "展现出",
+                "count": 1
+              },
+              {
+                "term": "广泛应用",
+                "count": 1
+              }
+            ],
+            "count": 2,
+            "weight": 6.0
+          },
+          {
+            "feature": "句长过于均一",
+            "detail": "句数 4，平均句长 26，标准差 3.7",
+            "weight": 8.0
+          }
+        ],
+        "metrics": {
+          "sentence_count": 4,
+          "avg_sentence_len": 26,
+          "sentence_len_std": 3.7,
+          "wc": 104
+        },
+        "suggestions": [
+          "打散句长：长短句交替，避免连续同长度句子。",
+          "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+          "把空泛大词换成原文已有的具体事实、数据或对象。"
+        ],
+        "block_id": 2,
+        "preview": "近年来，深度学习技术在图像识别领域得到了广泛应用。随着数据规模的不断扩大，卷积神经网络在特征提取方面展现出显著优势。研究"
+      },
+      {
+        "trace_index": 15.0,
+        "level": "medium",
+        "lang": "en",
+        "hits": [
+          {
+            "feature": "transition/cliche",
+            "terms": [
+              {
+                "term": "it is worth noting",
+                "count": 1
+              }
+            ],
+            "count": 1,
+            "weight": 3.0
+          },
+          {
+            "feature": "ai_buzzword",
+            "terms": [
+              {
+                "term": "underscore",
+                "count": 1
+              },
+              {
+                "term": "pivotal",
+                "count": 1
+              },
+              {
+                "term": "robust",
+                "count": 1
+              },
+              {
+                "term": "seamless",
+                "count": 1
+              }
+            ],
+            "count": 4,
+            "weight": 8.0
+          },
+          {
+            "feature": "mechanical_phrase",
+            "terms": [
+              {
+                "term": "it is worth noting",
+                "count": 1
+              }
+            ],
+            "count": 1,
+            "weight": 4.0
+          }
+        ],
+        "metrics": {
+          "sentence_count": 4,
+          "avg_sentence_len": 12.8,
+          "sentence_len_std": 7.7,
+          "wc": 51
+        },
+        "suggestions": [
+          "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+          "把空泛大词换成原文已有的具体事实、数据或对象。"
+        ],
+        "block_id": 7,
+        "preview": "First, we review existing image recognition methods. Second,"
+      },
+      {
+        "trace_index": 13.0,
+        "level": "low",
+        "lang": "zh",
+        "hits": [
+          {
+            "feature": "过渡词/套话",
+            "terms": [
+              {
+                "term": "综上所述",
+                "count": 1
+              },
+              {
+                "term": "值得注意的是",
+                "count": 1
+              }
+            ],
+            "count": 2,
+            "weight": 4.5
+          },
+          {
+            "feature": "机械短语",
+            "terms": [
+              {
+                "term": "值得注意的是",
+                "count": 1
+              }
+            ],
+            "count": 1,
+            "weight": 4.0
+          },
+          {
+            "feature": "总结复述",
+            "terms": [
+              {
+                "term": "综上所述",
+                "count": 1
+              },
+              {
+                "term": "综上",
+                "count": 1
+              }
+            ],
+            "count": 2,
+            "weight": 4.5
+          }
+        ],
+        "metrics": {
+          "sentence_count": 2,
+          "avg_sentence_len": 39,
+          "sentence_len_std": 1.0,
+          "wc": 78
+        },
+        "suggestions": [
+          "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。",
+          "删掉结尾复述段，最后一句直接落在事实上。"
+        ],
+        "block_id": 8,
+        "preview": "综上所述，本文围绕图像识别任务展开研究，验证了数据增强与网络深度对识别性能的影响。值得注意的是，本文方法在低分辨率图像上"
+      },
+      {
+        "trace_index": 10.0,
+        "level": "low",
+        "lang": "zh",
+        "hits": [
+          {
+            "feature": "过渡词/套话",
+            "terms": [
+              {
+                "term": "首先",
+                "count": 1
+              },
+              {
+                "term": "其次",
+                "count": 1
+              },
+              {
+                "term": "需要说明的是",
+                "count": 1
+              }
+            ],
+            "count": 3,
+            "weight": 6.0
+          },
+          {
+            "feature": "机械短语",
+            "terms": [
+              {
+                "term": "需要说明的是",
+                "count": 1
+              }
+            ],
+            "count": 1,
+            "weight": 4.0
+          }
+        ],
+        "metrics": {
+          "sentence_count": 4,
+          "avg_sentence_len": 30.8,
+          "sentence_len_std": 7.2,
+          "wc": 122
+        },
+        "suggestions": [
+          "删掉一半以上的过渡套话，用内容逻辑衔接代替“首先/其次/综上所述”。"
+        ],
+        "block_id": 4,
+        "preview": "需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。在实验部分，我"
+      }
+    ]
+  },
+  "sources": {
+    "enabled": false
+  },
+  "rewrite": {
+    "validate": {
+      "results": [
+        {
+          "block_id": 2,
+          "status": "accepted_with_warning",
+          "reasons": [],
+          "warnings": [
+            "与原文差异较大，请人工复核语义(余弦 0.3526)"
+          ],
+          "lexical_cosine": 0.3526,
+          "rewritten": "深度学习在图像识别中的应用已经相当普遍。数据规模上去之后，卷积神经网络在特征提取上的优势变得明显；网络越深，抽出的特征越抽象[1]。接下来的现实问题是：精度要保住，计算开销还得降。"
+        },
+        {
+          "block_id": 3,
+          "status": "accepted_with_warning",
+          "reasons": [],
+          "warnings": [
+            "与原文差异较大，请人工复核语义(余弦 0.4392)"
+          ],
+          "lexical_cosine": 0.4392,
+          "rewritten": "现有图像识别方法有哪些进展，本文先做了梳理；卷积神经网络的基本结构与训练流程也在分析之列。为检验所提方法是否有效，我们进一步开展了实验。相关结论可为后续研究提供参考。"
+        },
+        {
+          "block_id": 4,
+          "status": "accepted",
+          "reasons": [],
+          "warnings": [],
+          "lexical_cosine": 0.673,
+          "rewritten": "在方法梳理部分，本文回顾了现有图像识别方法，并分析了卷积神经网络的基本结构与训练流程。实验采用公开数据集，训练集、验证集与测试集按 7:2:1 划分（张三，2020）。所提方法在测试集上的准确率为 93.5%，比基线模型高 2.1 个百分点。"
+        },
+        {
+          "block_id": 7,
+          "status": "accepted",
+          "reasons": [],
+          "warnings": [],
+          "lexical_cosine": 0.8256,
+          "rewritten": "We survey existing image recognition methods, then examine how convolutional neural networks are structured. Experiments show the proposed method works. Data augmentation matters a lot here: it shapes how well the model generalizes, and the resulting pipeline can serve as a starting point for later work."
+        }
+      ],
+      "accepted_count": 4,
+      "rejected_count": 0,
+      "accepted": {
+        "2": "深度学习在图像识别中的应用已经相当普遍。数据规模上去之后，卷积神经网络在特征提取上的优势变得明显；网络越深，抽出的特征越抽象[1]。接下来的现实问题是：精度要保住，计算开销还得降。",
+        "3": "现有图像识别方法有哪些进展，本文先做了梳理；卷积神经网络的基本结构与训练流程也在分析之列。为检验所提方法是否有效，我们进一步开展了实验。相关结论可为后续研究提供参考。",
+        "4": "在方法梳理部分，本文回顾了现有图像识别方法，并分析了卷积神经网络的基本结构与训练流程。实验采用公开数据集，训练集、验证集与测试集按 7:2:1 划分（张三，2020）。所提方法在测试集上的准确率为 93.5%，比基线模型高 2.1 个百分点。",
+        "7": "We survey existing image recognition methods, then examine how convolutional neural networks are structured. Experiments show the proposed method works. Data augmentation matters a lot here: it shapes how well the model generalizes, and the resulting pipeline can serve as a starting point for later work."
+      }
+    },
+    "after_metrics": {
+      "estimated_copy_ratio_pct": 5.43,
+      "raw_copy_ratio_pct": 5.43,
+      "near_dup_ratio_pct": 0.0,
+      "ai_overall_index": 0.0,
+      "ai_overall_level": "low",
+      "ai_high_count": 0,
+      "ai_medium_count": 0
+    }
+  }
+}

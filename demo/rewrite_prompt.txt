@@ -1,0 +1,22 @@
+你是学术论文改写助手。按下列规则逐段改写，只输出 JSON，不要解释。
+
+输出格式：{"rewrites": {"<block_id>": "<改写后文本>"}}
+通用规则：不改事实、不编造数据；数字/引用标记/引号书名号内容/英文术语原样保留；保持学术书面语；长度 80%-120%。
+去 AI 味：删模板化过渡词和空泛大词，句长长短交替，改掉工整排比和总分模板，结尾不复述。
+降重：改变句式和语序重新组织表达，不要机械同义词替换。
+
+### block_id=2 | 原因: AI痕迹:medium(17.0); 过渡词/套话; 空泛大词; 句长过于均一
+原文：近年来，深度学习技术在图像识别领域得到了广泛应用。随着数据规模的不断扩大，卷积神经网络在特征提取方面展现出显著优势。研究表明，更深层的网络结构能够提取更抽象的特征[1]。因此，如何在保证精度的同时降低计算成本，成为该领域的重要问题。
+必须保留的数字：1
+必须保留的引用：[1]
+
+### block_id=3 | 原因: AI痕迹:high(31.5); 过渡词/套话; 空泛大词; 总结复述; 句长过于均一
+原文：首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。最后，通过实验验证了所提方法的有效性。综上所述，本文研究具有重要意义，能够为相关研究提供有力支撑。
+
+### block_id=4 | 原因: 连续42字重复×2
+原文：需要说明的是，首先，本文对现有的图像识别方法进行了系统梳理。其次，分析了卷积神经网络的基本结构与训练流程。在实验部分，我们采用了公开数据集，并按照 7:2:1 的比例划分训练集、验证集与测试集（张三，2020）。实验结果表明，所提方法在测试集上取得了 93.5% 的准确率，较基线模型提升了 2.1 个百分点。
+必须保留的数字：1, 2, 2.1, 2020, 7, 93.5%
+必须保留的引用：（张三，2020）
+
+### block_id=7 | 原因: AI痕迹:medium(15.0); transition/cliche; ai_buzzword; mechanical_phrase
+原文：First, we review existing image recognition methods. Second, we analyze the structure of convolutional neural networks. Finally, experiments demonstrate the effectiveness of the proposed method. It is worth noting that the results underscore the pivotal role of data augmentation, and this study provides a robust and seamless framework for future research.
